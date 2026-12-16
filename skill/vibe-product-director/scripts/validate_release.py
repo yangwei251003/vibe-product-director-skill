@@ -116,6 +116,10 @@ def main() -> int:
     skill_dir = args.skill_dir.resolve()
     checks = []
     try:
+        version = json.loads((skill_dir / "manifest.json").read_text(encoding="utf-8")).get("version")
+        if version != VERSION:
+            raise ValueError(f"Validator {VERSION} cannot verify {version}. "
+                             f'Use the matching script: python "{skill_dir / "scripts/validate_release.py"}"')
         unknown = sorted(p.name for p in skill_dir.iterdir() if p.name not in ALLOWED_TOP)
         if unknown:
             raise ValueError(f"Unknown top-level entries: {', '.join(unknown)}")
