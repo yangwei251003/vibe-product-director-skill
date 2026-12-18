@@ -56,3 +56,7 @@ python scripts/build_release.py --output-dir <新建输出目录>
 这是AI辅助开发的本机定制项目，2.2参考了Matt Pocock方法体系的中文整理，保留[来源与原MIT](THIRD_PARTY_NOTICES.md)。[PROVENANCE.md](PROVENANCE.md)说明版本选择。自有部分采用[MIT](LICENSE)。
 
 继续通过真实访谈校正分支覆盖、问题负担和蓝图交接；版本变更写入[CHANGELOG.md](CHANGELOG.md)。原本地项目和不同安装版保留，本批不自动替换全局技能。
+
+## 同题对照
+
+[社团报名的三版演练](docs/signup.md) 从变更影响、证据到跨轮恢复，附可复核输入与失败判据。
